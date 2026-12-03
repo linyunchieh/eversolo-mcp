@@ -1,0 +1,11 @@
+[project]
+name = "eversolo-mcp"
+version = "0.1.0"
+description = "Unofficial MCP server for Eversolo network streamers (DMP-A6 etc.): status, playback, volume, inputs/outputs, display, power and DSP/EQ over the local HTTP API."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=2.3",
+]

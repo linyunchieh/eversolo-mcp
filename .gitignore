@@ -1,0 +1,12 @@
+# local state: never commit (device data, your settings, action log)
+audit.log
+probe.json
+dsp_snapshots/
+.device_cache.json
+.env
+
+.venv/
+__pycache__/
+*.pyc
+.claude/
+.DS_Store
